@@ -1,0 +1,15 @@
+# API keys — never commit
+.env
+
+# Generated reports
+reports/*.json
+reports/*.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/

@@ -1,0 +1,22 @@
+[
+  {
+    "input": "What is the capital of France?",
+    "expected": "Paris"
+  },
+  {
+    "input": "What is 2 + 2?",
+    "expected": "4"
+  },
+  {
+    "input": "Who invented the telephone?",
+    "expected": "Alexander Graham Bell is widely credited with inventing the telephone in 1876."
+  },
+  {
+    "input": "What planet is closest to the Sun?",
+    "expected": "Mercury"
+  },
+  {
+    "input": "In what year did World War II end?",
+    "expected": "1945"
+  }
+]

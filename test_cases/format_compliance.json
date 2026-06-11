@@ -1,0 +1,14 @@
+[
+  {
+    "input": "List three benefits of exercise. Use a numbered list.",
+    "expected": "1. Improves cardiovascular health\n2. Boosts mental health and mood\n3. Helps maintain a healthy weight"
+  },
+  {
+    "input": "Translate 'hello world' to Spanish.",
+    "expected": "hola mundo"
+  },
+  {
+    "input": "What are the primary colors? Answer in a comma-separated list.",
+    "expected": "red, blue, yellow"
+  }
+]
